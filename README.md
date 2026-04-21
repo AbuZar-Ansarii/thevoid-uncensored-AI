@@ -107,8 +107,20 @@ Run the AI engine **directly on your Android phone or tablet** — no PC require
 4. Select your model (Gemma 2 2B recommended for most Android devices)
 5. Wait for downloads to complete — **keep Termux in the foreground!**
 
-### Launch
-```bash
+### Clone the repo
+```
+git clone https://github.com/AbuZar-Ansarii/thevoid-uncensored-AI.git
+```
+### Nevigae to cloned repo
+```
+cd thevoid-uncensored-AI
+```
+### Install Uncensored AI LLM
+```
+bash Android/install.sh
+```
+### Launch Chat Interface of Uncensored AI
+```
 bash Android/start.sh
 ```
 The AI engine starts and Chrome opens automatically with the chat UI.
