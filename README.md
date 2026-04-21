@@ -111,7 +111,7 @@ Run the AI engine **directly on your Android phone or tablet** — no PC require
 ```
 git clone https://github.com/AbuZar-Ansarii/thevoid-uncensored-AI.git
 ```
-### Nevigae to cloned repo
+### Nevigate to cloned repo
 ```
 cd thevoid-uncensored-AI
 ```
